@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Connects</title>
+    <!-- FontAwesome for Social Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+
+    <!-- Dynamic Background Elements -->
+    <div class="bg-glow" id="glow1"></div>
+    <div class="bg-glow-2" id="glow2"></div>
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Main Card Container -->
+    <div class="profile-container" id="profileCard">
+        
+        <!-- Status Indicator -->
+        <div class="status-badge">
+            <span class="status-dot"></span> Active Now
+        </div>
+
+        <!-- Avatar Section -->
+        <div class="avatar-wrapper">
+            <div class="avatar-pulse"></div>
+            <!-- Dynamic profile image placeholder -->
+            <img src="FaceLogo.png" alt="Profile Picture" class="avatar-img">
+        </div>
+
+        <!-- Bio Info -->
+        <h1>Kumar Thakare !!</h1>
+        <p class="tagline">Wed Designer // Catch me on my socials below ⚡</p>
+
+        <!-- Social Connections Links -->
+        <div class="links-wrapper">
+            
+            <!-- Instagram -->
+            <a href="https://instagram.com/kumar_thakare._" target="_blank" class="social-card instagram">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+                <i class="fas fa-chevron-right arrow-icon"></i>
+            </a>
+
+            <!-- Snapchat -->
+            <a href="https://www.snapchat.com/@kumar_thakare26?share_id=ZJURS_e6fdM&locale=en-IN" target="_blank" class="social-card snapchat">
+                <i class="fab fa-snapchat"></i>
+                <span>Snapchat</span>
+                <i class="fas fa-chevron-right arrow-icon"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/kumar-thakare?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-card linkedin">
+                <i class="fab fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+                <i class="fas fa-chevron-right arrow-icon"></i>
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <p class="footer-text">© 2026 DESIGNED by KUMAR</p>
+    </div>
+
+    <div id="welcome-overlay" aria-hidden="false">
+        <div id="welcome-card" role="dialog" aria-modal="true" aria-label="Welcome">
+
+            <div class="welcome-logo">
+                <img id="welcome-avatar" src="FaceLogo.png" alt="Logo">
+            </div>
+
+            <div id="welcome-title">WELCOME TO MY SOCIAL WORLD</div>
+            <div id="welcome-subtitle">Welcome</div>
+
+
+
+
+            <div id="welcome-loader" aria-hidden="true"><span></span></div>
+
+            <div style="height:10px;"></div>
+
+
+
+            <div style="margin-top:18px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+                <button id="welcome-enter" type="button" style="
+                    appearance:none; border:1px solid rgba(0,183,255,0.35); background:rgba(0,183,255,0.12);
+                    color:#00f2fe; padding:10px 16px; border-radius:14px; font-weight:700; cursor:pointer;
+                    box-shadow: 0 0 0 rgba(0,183,255,0.0);
+                ">
+                    Enter
+                </button>
+            </div>
+
+            <div style="margin-top:10px; color: rgba(143,160,188,0.7); font-size: 0.85rem;">
+                Press <b>Esc</b> to skip
+            </div>
+
+            <div style="height:10px;"></div>
+            <div id="welcome-name" style="display:none"></div>
+            <div id="welcome-role" style="display:none"></div>
+        </div>
+    </div>
+
+    <script src="welcome.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
